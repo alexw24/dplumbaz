@@ -140,6 +140,77 @@ The maintenance reality is also worth weighing. Three or four bags of salt a yea
 
 We're happy to install salt-free systems. For most East Valley addresses at peak hardness, salt-based ion exchange is the more reliable choice.
 
+## Softener Options and Add-Ons at a Glance
+
+Every quote we send lists the core softening technology plus the optional stages that can be installed in line with it. Here's what each one does, what it doesn't, and how it holds up in East Valley conditions.
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Role</th>
+<th>What it does</th>
+<th>What it doesn't do</th>
+<th>Maintenance</th>
+<th>East Valley fit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><a href="/water-quality/whole-home-filtration/#salt-based-water-softener">Salt-Based Softener</a></strong></td>
+<td>Core system</td>
+<td>Removes calcium and magnesium by ion exchange. Measurably soft water at every indoor tap; stops scale in pipes, water heater, and appliances; better lathering, skin, and hair.</td>
+<td>Doesn't remove arsenic, PFAS, nitrate, TDS, chlorine, or VOCs.</td>
+<td>Salt top-off every 4–8 weeks; annual service check.</td>
+<td style="background:#c8e6c9">Effective at any hardness, including Mesa and Tempe peaks.</td>
+</tr>
+<tr>
+<td><strong><a href="/water-quality/whole-home-filtration/#tac-conditioner-salt-free-softener">TAC Conditioner</a></strong></td>
+<td>Salt-free alternative</td>
+<td>Changes the crystal structure of hardness minerals so they're less likely to stick to surfaces. No salt, no regeneration, no drain.</td>
+<td>Minerals stay in the water. Water remains chemically hard; no improvement in lathering, skin, or hair.</td>
+<td>Media replacement every several years.</td>
+<td style="background:#fff9c4">Effectiveness drops above ~18 gpg. Marginal for Scottsdale and San Tan Valley; unreliable at Mesa and Tempe peaks.</td>
+</tr>
+<tr>
+<td><strong>Citric Acid / Chelation</strong> (Nuvo H2O and similar)</td>
+<td>Salt-free alternative</td>
+<td>Injects a citric acid sequestrant that binds calcium and magnesium so they stay suspended instead of depositing as scale. No salt, no electrical, no drain.</td>
+<td>Minerals stay in the water. Water remains chemically hard; no lathering, skin, or hair benefit. Slightly lowers pH, a concern for older copper lines.</td>
+<td>Cartridge replacement roughly every 6 months.</td>
+<td style="background:#fff9c4">Ratings vary by configuration; performance at East Valley peak hardness is unreliable.</td>
+</tr>
+<tr>
+<td><strong><a href="/water-quality/whole-home-filtration/#sediment-filtration">5 Micron Sediment Filter</a></strong></td>
+<td>Add-on (pre-filter)</td>
+<td>Traps sand, silt, rust, and scale flakes before they reach the softener resin and control valve.</td>
+<td>Doesn't remove anything dissolved: no effect on hardness, chlorine, or chemical contaminants.</td>
+<td>Cartridge swap every 6–12 months depending on sediment load.</td>
+<td style="background:#c8e6c9">Recommended with every softener. Protects the resin bed and extends valve life.</td>
+</tr>
+<tr>
+<td><strong><a href="/water-quality/whole-home-filtration/#activated-carbon-filtration">Carbon Filter</a></strong></td>
+<td>Add-on</td>
+<td>Removes chlorine, chloramines, VOCs, and some disinfection byproducts. Improves taste and odor at every tap, including showers. Activated or catalytic carbon depending on your city's disinfectant.</td>
+<td>Doesn't remove hardness, arsenic, nitrate, or TDS.</td>
+<td>Media replacement every several years.</td>
+<td style="background:#c8e6c9">Recommended. Chloramine degrades softener resin over time; carbon ahead of the softener protects it.</td>
+</tr>
+<tr>
+<td><strong><a href="/water-quality/whole-home-filtration/#uv-disinfection-add-on">UV Filter</a></strong></td>
+<td>Add-on</td>
+<td>Inactivates bacteria, viruses, and other pathogens with ultraviolet light. No chemicals added.</td>
+<td>Doesn't touch minerals, chemicals, or sediment. Needs clear water upstream to work.</td>
+<td>Lamp replacement annually; sleeve cleaning.</td>
+<td style="background:#fff9c4">Situational. Relevant for well water or as a post-RO stage; not needed on most municipal supplies.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+For most East Valley homes the quote comes back as a sediment pre-filter, a carbon stage, and a salt-based softener, with an [under-sink RO](/water-quality/reverse-osmosis/) at the kitchen tap if drinking water quality is a goal. The [whole-home filtration page](/water-quality/whole-home-filtration/) covers each stage in more depth.
+
 ## Sizing for Your Household
 
 Grain capacity is the measure that matters. A softener sized too small regenerates constantly: you burn through salt fast, the resin never fully recovers between cycles, and you don't get consistent soft water. A softener sized too large sits idle too long between cycles, which allows the resin to pack and degrade.
